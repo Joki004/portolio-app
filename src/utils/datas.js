@@ -36,7 +36,7 @@ const secondaryTitle = "CS Master's Student • Business-Minded Problem Solver";
 
 let aboutmeText1 = `Talking about myself is challenging because I'm enthusiastic about so many things. But if I had to pick one word, it would be "DISCOVERING." I am naturally curious and enjoy uncovering new domains, ideas and approaches to solving problems. I bring a Swiss Army Knife mindset: combining different perspectives and tools to turn complexity into clear, practical solutions.`;
 
-let aboutmeText2 = `I hold a Bachelor’s degree in Computer Science and am currently pursuing a Master’s degree specializing in Intelligent Database Systems. I focus on building backend and data systems in Python and Java. Recent work includes an IoT data platform with versioned data contracts and fault-injecting simulators, an LLM agentic workflow that finished in the top 10% of HackerRank Orchestrate, and a Stripe-integrated Spring Boot backend.`;
+let aboutmeText2 = `I hold a Bachelor of Engineering (Inżynier) in Computer Science and am currently pursuing a Master’s degree specializing in Intelligent Database Systems. I focus on building backend and data systems in Python and Java. Recent work includes an IoT data platform with versioned data contracts and fault-injecting simulators, an LLM agentic workflow that finished in the top 10% of HackerRank Orchestrate, and a Stripe-integrated Spring Boot backend.`;
 
 let aboutmeText3 = `My curiosity also extends beyond IT. It helps me understand operations, strategy, customers and the wider context in which technology creates value. Outside work and study, I enjoy sports, music, reading and discovering new cultures and experiences—interests that continue to shape how I learn, communicate and approach challenges.`;
 
