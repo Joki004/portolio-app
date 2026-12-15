@@ -78,7 +78,7 @@ export const projectsData = [
     name: "BSB",
 
     featured: true,
-    featuredOrder: 1,
+    featuredOrder: 4,
 
     category: "Production Digital Commerce Platform",
     role: "Full-Stack Developer & Product Builder",
@@ -133,9 +133,108 @@ export const projectsData = [
     images: [bsbImages],
   },
   {
-    name: "Tanganyika",
+    name: "LoRa Mesh + Azure Digital Twin",
+
+    featured: true,
+    featuredOrder: 1,
+
+    category: "IoT Data Platform",
+    role: "Software Lead (IT/CS), two-person team",
+    state: "In active development",
+
+    summary:
+      "Software lead in a two-person team building an IoT data platform: a custom LoRa mesh feeding a Raspberry Pi gateway, designed to forward telemetry to Azure.",
+
+    caseStudy: {
+      challenge:
+        "Environmental sensors often sit where Wi-Fi or cellular is unavailable, and single-hop radio fails when a node is out of range.",
+
+      solution:
+        "Three Heltec V3 (ESP32-S3 + SX1262) boards form a custom EU868 LoRa mesh with route fallback (A→B→C, direct A→C), feeding a Raspberry Pi gateway that will forward telemetry to Azure (IoT Hub, Functions, Cosmos DB, Digital Twins) and a Next.js dashboard.",
+
+      contribution:
+        "Software lead in a two-person team. I designed the end-to-end architecture and ADR, and the versioned telemetry contract (JSON Schema, binary radio frame, golden vectors). I built Python simulators with fault injection (duplicates, stale data, sequence gaps, out-of-order delivery) and deterministic mesh routing, with 85 tests, and set up GitHub Actions CI (contract validation, tests, ruff, history-wide secret scanning). My partner owns hardware, firmware and radio.",
+
+      architecture:
+        "Three Heltec V3 (ESP32-S3 + SX1262) boards form a custom EU868 LoRa mesh with route fallback (A→B→C, direct A→C), feeding a Raspberry Pi gateway. The gateway and Azure parts (IoT Hub, Functions, Cosmos DB, Digital Twins, Next.js dashboard) are designed, not yet deployed.",
+
+      outcome:
+        "Phase 1 is complete (contracts, simulators, CI, first hardware bench tests). Radio, firmware and the cloud pipeline are in progress.",
+    },
+
+    highlights: [
+      "Versioned telemetry contract: JSON Schema, binary radio frame, golden vectors.",
+      "Python simulators with fault injection (duplicates, stale data, sequence gaps, out-of-order delivery) and deterministic mesh routing, 85 tests.",
+      "GitHub Actions CI: contract validation, tests, ruff, history-wide secret scanning.",
+      "Gateway and Azure parts are designed, not yet deployed.",
+    ],
+
+    githublink: "",
+    weblink: "",
+
+    technologies: [
+      "Python",
+      "JSON Schema",
+      "GitHub Actions",
+      "ruff",
+      "C++ (firmware, partner)",
+      "Azure IoT Hub",
+      "Azure Functions",
+      "Cosmos DB",
+      "Azure Digital Twins",
+      "Next.js",
+    ],
+
+    images: [],
+  },
+  {
+    name: "HackerRank Orchestrate: AI Agent Challenge",
+
     featured: true,
     featuredOrder: 2,
+
+    category: "AI Agent Challenge • Top 10%",
+    role: "Solo participant",
+    state: "Completed",
+
+    summary:
+      "A 3-stage system, with deterministic code around a tool-using LLM stage, that plans ad-budget allocations for 500 marketing requests. Finished #409 of 4,448 (top 10%).",
+
+    caseStudy: {
+      challenge:
+        "In 24 hours, plan ad-budget allocations for 500 marketing requests (which ads to fund, where, and how to split the budget), using only evidence available at each request's decision date and leaving money unallocated when the evidence doesn't support it.",
+
+      solution:
+        "A 3-stage pipeline with deterministic code around a tool-using LLM stage: ETL (data joins, date filtering, precomputed metrics), a Gemini agent (creative, A/B test and video analysis) and validation (budget, caps, limits). Failing plans are returned with structured errors, and a validated fallback plan is available.",
+
+      contribution:
+        "I designed and built the whole system, plus a custom evaluator (code checks + AI judge, per-case traces) and a token usage report.",
+
+      architecture:
+        "ETL stage (data joins, date filtering, precomputed metrics) → Gemini agent (creative, A/B test and video analysis) → validation stage (budget, caps, limits). Plans that fail validation go back to the agent with structured errors, and a validated fallback plan is the safety net.",
+
+      outcome:
+        "Ranked #409 of 4,448 participants (top 10%) with a final score of 72/100, and 36/37 on the worked samples. Evaluator-confirmed failures dropped from 9 to 0 over three runs. Lesson: measure accuracy against hand-checked answers early, not only against my own checks.",
+    },
+
+    highlights: [
+      "#409 of 4,448 participants (top 10%), final score 72/100; 36/37 on the worked samples.",
+      "Pipeline: ETL → Gemini agent → validation of budget, caps and limits.",
+      "Failing plans returned with structured errors, plus a validated fallback plan.",
+      "Custom evaluator (code checks + AI judge, per-case traces); evaluator-confirmed failures reduced from 9 to 0 over three runs.",
+    ],
+
+    githublink: "https://github.com/Joki004/hackerrank-orchestrate-december26",
+    weblink: "",
+
+    technologies: ["Python", "SQL", "Gemini API", "Claude Code", "Git"],
+
+    images: [],
+  },
+  {
+    name: "Tanganyika",
+    featured: true,
+    featuredOrder: 3,
     category: "Automated Digital Commerce Platform",
     role: "Full-Stack Developer",
     state: "In active development",
@@ -169,7 +268,7 @@ export const projectsData = [
     name: "FlooDish",
 
     featured: true,
-    featuredOrder: 3,
+    featuredOrder: 5,
 
     category: "Bachelor’s Thesis • Intelligent Food Management",
     role: "Full-Stack Developer & Researcher",
@@ -225,67 +324,10 @@ export const projectsData = [
     images: [flooDishImages],
   },
   {
-  name: "LoRa Mesh Digital Twin",
-featured: true,
-    featuredOrder: 4,
-
-  category: "Cross-Disciplinary IoT R&D",
-  role:
-    "Cloud & Software Engineer • In collaboration with Eng. Chris Kombo",
-  state: "Research & prototyping",
-
-  summary:
-    "An early-stage IoT project designing a LoRa mesh network connected to Azure IoT services and a Digital Twin for monitoring environmental and network telemetry.",
-
-  caseStudy: {
-    challenge:
-      "Remote sensor networks require reliable long-range communication, low power consumption and clear visibility into device health and environmental conditions.",
-
-    solution:
-      "The planned system combines LoRa mesh nodes, environmental sensors and a Raspberry Pi gateway with an Azure-based telemetry pipeline, Digital Twin and monitoring dashboard.",
-
-    contribution:
-      "I am responsible for the Azure environment, gateway-to-cloud integration, data pipeline, Digital Twin model and visualization layer. Eng. Chris Kombo leads the electronics, RF analysis, link-budget calculations, power optimization and embedded-node implementation.",
-
-    architecture:
-      "The planned architecture uses ESP32-based LoRa nodes with BME280 sensors, a Raspberry Pi gateway, MQTT communication, Azure IoT Hub, Azure Functions or Stream Analytics, Azure Digital Twins and a dashboard for telemetry visualization.",
-
-    outcome:
-      "The project is currently in its research and prototyping phase, with architecture planning, component selection, link-budget analysis and cloud-environment setup underway.",
-  },
-
-  highlights: [
-    "Combines electronics, radio-frequency engineering, cloud development and data visualization.",
-    "Plans to monitor temperature, humidity, pressure, battery level, RSSI and SNR.",
-    "Explores custom mesh routing rather than relying entirely on a ready-made LoRaWAN gateway.",
-    "Uses a Digital Twin to represent and monitor the state of each network node.",
-  ],
-
-  githublink: "",
-  weblink: "",
-
-  technologies: [
-    "LoRa",
-    "ESP32",
-    "BME280",
-    "Raspberry Pi",
-    "Python",
-    "MQTT",
-    "Azure IoT Hub",
-    "Azure Functions",
-    "Azure Stream Analytics",
-    "Azure Digital Twins",
-    "React",
-    "Power BI",
-  ],
-
-  images: [],
-},
-  {
     name: "LendAHand",
 
-    featured: true,
-    featuredOrder: 5,
+    featured: false,
+    featuredOrder: 6,
 
     category: "Full-Stack Mobile Platform",
     role: "Full-Stack Developer",
@@ -323,10 +365,64 @@ featured: true,
   },
 
   {
+    name: "MuriseGames",
+
+    featured: false,
+
+    category: "Event Platform",
+    role: "Co-developer (team of two)",
+    state: "Live, V2 planned",
+
+    summary:
+      "An app for organising themed game nights: events, teams, schedules, live game screens and leaderboards. V1 was used live at For the Plot (28 Nov 2026, about 20 players); V2 is planned.",
+
+    caseStudy: {
+      challenge:
+        "Running a multi-game event night where hosts, players, referees and judges each need the right screen at the right time.",
+
+      solution:
+        "A web app with role-based screens (host, TV, players, referees, judges) driven by a host-controlled run of show, plus a live leaderboard and paper-score backups.",
+
+      contribution:
+        "Co-built the app as a team of two (frontend and backend).",
+
+      architecture:
+        "Next.js frontend, Spring Boot API, Supabase PostgreSQL and Auth, Flyway migrations, frontend on Vercel, backend on Railway, with separate local and prod environments.",
+
+      outcome:
+        "Used live at a real event with about 20 players. The main lesson: people still had to ask the organiser what to do next. V2 targets a self-guiding night: a \"Now / Next\" home per role, every action within 2–3 taps, notifications with sound when it's someone's turn, and joining by QR code or event code without an account.",
+    },
+
+    highlights: [
+      "Balanced schedule: each team plays each game once.",
+      "Run of show: the host starts each time slot and every screen switches with it.",
+      "Screens per role: host, TV, players (phones), referees and judges.",
+      "Referee desk with live trackers, score entry, and a hidden/public/frozen leaderboard.",
+    ],
+
+    githublink: "https://github.com/Joki004/MuriseGames",
+    weblink: "https://murise-games.vercel.app",
+
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Java 21",
+      "Spring Boot",
+      "Supabase (PostgreSQL, Auth)",
+      "Flyway",
+      "Vercel (frontend)",
+      "Railway (backend)",
+    ],
+
+    images: [],
+  },
+
+  {
     name: "Polifans",
 
     featured: false,
-    featuredOrder: 3,
+    featuredOrder: 7,
 
     category: "Marketplace Platform",
     role: "Full-Stack Developer",
@@ -451,7 +547,7 @@ featured: true,
     name: "MoneyMinder",
 
     featured: false,
-    featuredOrder: 4,
+    featuredOrder: 8,
 
     category: "Personal Finance Application",
     role: "Full-Stack Developer",

@@ -126,7 +126,7 @@ const Home = ({ imageURL, person, text, secondaryText }) => {
         style={{ ...HomeStyle.image, objectFit: "cover" }}
       />
       <h1 style={{ ...HomeStyle.person }}>
-       Engr.  {person.firstName} {person.lastName}
+       {person.firstName} {person.lastName}
       </h1>
       <div style={{ ...HomeStyle.headlineGroup }}>
         <p style={{ ...HomeStyle.description }}>{text}</p>

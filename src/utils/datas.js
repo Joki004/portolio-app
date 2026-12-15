@@ -31,12 +31,12 @@ const person = {
   lastName: "Mumb Mulaj Kambaj",
 };
 
-const jobTitle = "Full-Stack Software Developer";
-const secondaryTitle = "Business-Minded Problem Solver • CS Master’s Candidate";
+const jobTitle = "Software Engineer · Backend & Data";
+const secondaryTitle = "CS Master's Student • Business-Minded Problem Solver";
 
 let aboutmeText1 = `Talking about myself is challenging because I'm enthusiastic about so many things. But if I had to pick one word, it would be "DISCOVERING." I am naturally curious and enjoy uncovering new domains, ideas and approaches to solving problems. I bring a Swiss Army Knife mindset: combining different perspectives and tools to turn complexity into clear, practical solutions.`;
 
-let aboutmeText2 = `I hold a Bachelor’s degree in Computer Science and am currently pursuing a Master’s degree specializing in Intelligent Database Systems. As a full-stack software developer, I am strengthening my experience across application development, databases, automation and AI. At Philips, my role as a Services & Solutions Delivery Specialist and AI Champion allows me to connect technical thinking with process improvement and business needs. Alongside this experience, I am developing practical knowledge of Azure and Databricks to expand my capabilities in cloud and data-driven systems.`;
+let aboutmeText2 = `I hold a Bachelor’s degree in Computer Science and am currently pursuing a Master’s degree specializing in Intelligent Database Systems. I focus on building backend and data systems in Python and Java. Recent work includes an IoT data platform with versioned data contracts and fault-injecting simulators, an LLM agentic workflow that finished in the top 10% of HackerRank Orchestrate, and a Stripe-integrated Spring Boot backend.`;
 
 let aboutmeText3 = `My curiosity also extends beyond IT. It helps me understand operations, strategy, customers and the wider context in which technology creates value. Outside work and study, I enjoy sports, music, reading and discovering new cultures and experiences—interests that continue to shape how I learn, communicate and approach challenges.`;
 
@@ -60,17 +60,28 @@ const experienceSections = [
     title: "Professional Experience",
     entries: [
       {
-        date: "Mar 2025 - Present",
+        date: "Sep 2026 - Present",
+        organization: "Infosys",
+        location: "Lodz, Poland",
+        position: "Process Specialist",
+        current: true,
+        summary:
+          "Manage end-to-end order processes and build automation and tracking tools to reduce manual work.",
+        tags: ["Process Automation", "Operations", "Cross-functional Collaboration"],
+      },
+      {
+        date: "Mar 2025 - Sep 2026",
         organization: "Philips",
         location: "Lodz, Poland",
-        position: "Services & Solutions Delivery Specialist | AI Champion",
-        current: true,
+        position: "Services & Solutions Delivery Specialist",
+        current: false,
         summary:
           "Support services and solutions delivery for international operations while applying technology to workflow and process improvement.",
         highlights: [
           "Coordinate operational data flows and customer communication across international delivery processes.",
           "Analyze internal workflows and contribute to automation and AI solutions using Microsoft Power Apps and Copilot Studio.",
           "Use Power BI for service-performance analysis and SAP to support invoice-dispute and operational data processes.",
+          "Acted as the team's informal AI champion, building a Copilot Studio agent that analyzes recurring emails and sends reminders.",
         ],
         tags: ["Power Apps", "Copilot Studio", "Power BI", "SAP", "Smax (Salesforce)"],
       },
@@ -92,7 +103,7 @@ const experienceSections = [
         date: "Oct 2023 - Feb 2024",
         organization: "Smart Soft Solution",
         location: "Lodz, Poland",
-        position: "Frontend Developer Intern",
+        position: "React Native Developer Intern",
         summary:
           "Contributed to a real-time animal-health monitoring application as part of a four-person development team.",
         highlights: [
@@ -141,7 +152,7 @@ const experienceSections = [
         date: "Sep 2021 - Jul 2025",
         organization: "Lodz University of Technology",
         location: "Lodz, Poland",
-        position: "Bachelor of Computer Science",
+        position: "BEng (Inżynier) in Computer Science",
         summary: "Specialization: Data Exploration, Analysis and Databases.",
         highlights: [
           "Completed advanced coursework in programming, database management and software engineering.",
@@ -165,6 +176,15 @@ const experienceSections = [
     id: "development",
     title: "Business, Leadership & Development",
     entries: [
+      {
+        date: "May 2026 - Sep 2026",
+        organization: "MNIAMI Ice Cream",
+        location: "Lodz, Poland",
+        position: "Franchise Owner",
+        summary:
+          "Launched and ran a seasonal franchise, leading a team of four employees.",
+        tags: ["Entrepreneurship", "Team Leadership", "Operations"],
+      },
       {
         date: "Jun 2024 - Present",
         organization: "Erasmus Student Network, TUL",
@@ -235,8 +255,8 @@ const skillsData = [
     description:
       "Languages used across software, data and academic projects.",
     skills: [
-      createSkill("Java", "projects", JavaIcon),
       createSkill("Python", "projects", PythonIcon),
+      createSkill("Java", "projects", JavaIcon),
       createSkill("TypeScript", "projects", TypeScriptIcon),
       createSkill("JavaScript", "projects", JavascriptIcon),
       createSkill("SQL", "projects"),
@@ -279,7 +299,6 @@ const skillsData = [
       createSkill("Firebase / NoSQL", "projects", FirebaseIcon),
       createSkill("Supabase", "projects"),
       createSkill("Microsoft Azure", "developing"),
-      createSkill("Databricks", "developing"),
       createSkill("Azure IoT", "developing"),
     ],
   },
@@ -294,6 +313,8 @@ const skillsData = [
       createSkill("SAP", "work"),
       createSkill("Excel & VBA", "work"),
       createSkill("Fuzzy Logic", "projects"),
+      createSkill("Gemini API", "projects"),
+      createSkill("Claude Code", "projects"),
     ],
   },
   {
@@ -307,6 +328,9 @@ const skillsData = [
       createSkill("Stripe", "projects", StripeIcon),
       createSkill("Vercel & Netlify", "projects"),
       createSkill("Railway", "projects"),
+      createSkill("Linux (RHEL)", "developing"),
+      createSkill("GitHub Actions / CI", "projects"),
+      createSkill("JSON Schema", "projects"),
     ],
   },
 ];
