@@ -1,10 +1,59 @@
 import React, { useEffect } from "react";
-import Button from "react-bootstrap/Button";
-import Modal from "react-bootstrap/Modal";
+import Dialog from "@mui/material/Dialog";
+import MuiButton from "@mui/material/Button";
 import { useElements } from "../functions/context";
 import backgroundImage from "../../assets/sam-quek-0qHN3cX1M0U-unsplash.jpg";
 import ToggleRight from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/regular/bx-toggle-right.svg?react";
 import ToggleLeft from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/regular/bx-toggle-left.svg?react";
+// Look-alike of the former react-bootstrap modal and buttons.
+const closeIcon = (
+  <svg viewBox="0 0 16 16" fill="#000" width="1em" height="1em" aria-hidden="true">
+    <path d="M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414z" />
+  </svg>
+);
+
+const dialogSx = {
+  "& .MuiDialog-container": { alignItems: "flex-start" },
+  "& .MuiDialog-paper": {
+    margin: "1.75rem auto",
+    width: "calc(100% - 1rem)",
+    maxWidth: "500px",
+    backgroundColor: "#fff",
+    backgroundImage: "none",
+    boxShadow: "none",
+    border: "1px solid rgba(0, 0, 0, 0.175)",
+    borderRadius: "0.5rem",
+    overflow: "hidden",
+  },
+  "& .MuiBackdrop-root": { backgroundColor: "rgba(0, 0, 0, 0.5)" },
+};
+
+const buttonSx = (bg, hoverBg, border, hoverBorder, focusRgb) => ({
+  padding: "0.375rem 0.75rem",
+  margin: "0.25rem",
+  minWidth: 0,
+  fontFamily: "inherit",
+  fontSize: "1rem",
+  fontWeight: 400,
+  lineHeight: 1.5,
+  textTransform: "none",
+  color: "#fff",
+  backgroundColor: bg,
+  border: `1px solid ${border}`,
+  borderRadius: "0.375rem",
+  boxShadow: "none",
+  transition:
+    "color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out",
+  "&:hover": {
+    backgroundColor: hoverBg,
+    borderColor: hoverBorder,
+    boxShadow: "none",
+  },
+  "&:focus-visible": {
+    boxShadow: `0 0 0 0.25rem rgba(${focusRgb}, .5)`,
+  },
+});
+
 export function SettingModal({ show, handleClose, handleShow }) {
   const {
     darkMode,
@@ -117,11 +166,53 @@ export function SettingModal({ show, handleClose, handleShow }) {
 
   return (
     <>
-      <Modal show={show} onHide={handleClose}>
-        <Modal.Header style={{ ...Modalstyle.Modal }} closeButton>
-          <Modal.Title>Settings</Modal.Title>
-        </Modal.Header>
-        <Modal.Body style={{ ...Modalstyle.Modal }}>
+      <Dialog open={Boolean(show)} onClose={handleClose} sx={dialogSx}>
+        <div
+          style={{
+            ...Modalstyle.Modal,
+            display: "flex",
+            flexShrink: 0,
+            alignItems: "center",
+            justifyContent: "space-between",
+            padding: "1rem",
+            borderBottom: "1px solid #dee2e6",
+          }}
+        >
+          <div
+            style={{
+              margin: 0,
+              fontSize: "min(calc(1.275rem + 0.3vw), 1.5rem)",
+              fontWeight: 500,
+              lineHeight: 1.5,
+            }}
+          >
+            Settings
+          </div>
+          <button
+            type="button"
+            aria-label="Close"
+            onClick={handleClose}
+            style={{
+              boxSizing: "content-box",
+              width: "1em",
+              height: "1em",
+              padding: "0.5rem",
+              margin: "-0.5rem -0.5rem -0.5rem auto",
+              fontSize: "1rem",
+              border: 0,
+              borderRadius: "0.375rem",
+              background: "transparent",
+              opacity: 0.5,
+              cursor: "pointer",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+            }}
+          >
+            {closeIcon}
+          </button>
+        </div>
+        <div style={{ ...Modalstyle.Modal, padding: "1rem" }}>
           <div style={{ ...Modalstyle.body }}>
             <div style={{ ...Modalstyle.darkMode }}>
               <p>Dark mode :</p>
@@ -244,20 +335,35 @@ export function SettingModal({ show, handleClose, handleShow }) {
               </span>
             </div>
           </div>
-        </Modal.Body>
-        <Modal.Footer style={{ ...Modalstyle.Modal }}>
-          <Button variant="secondary" onClick={handleClose}>
-            Close
-          </Button>
-          <Button
-            variant="primary"
+        </div>
+        <div
+          style={{
+            ...Modalstyle.Modal,
+            display: "flex",
+            flexWrap: "wrap",
+            alignItems: "center",
+            justifyContent: "flex-end",
+            padding: "0.75rem",
+            borderTop: "1px solid #dee2e6",
+          }}
+        >
+          <MuiButton
+            disableRipple
             onClick={handleClose}
+            sx={buttonSx("#6c757d", "#5c636a", "#6c757d", "#565e64", "130, 138, 145")}
+          >
+            Close
+          </MuiButton>
+          <MuiButton
+            disableRipple
+            onClick={handleClose}
+            sx={buttonSx("#0d6efd", "#0b5ed7", "#0d6efd", "#0a58ca", "49, 132, 253")}
             style={{ backgroundColor: mainColor }}
           >
             Ok
-          </Button>
-        </Modal.Footer>
-      </Modal>
+          </MuiButton>
+        </div>
+      </Dialog>
     </>
   );
 }
