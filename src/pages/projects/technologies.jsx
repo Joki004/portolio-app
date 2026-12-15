@@ -8,28 +8,28 @@ import PaletteRoundedIcon from "@mui/icons-material/PaletteRounded";
 
 import { useElements } from "../../utils/functions/context";
 
-import { ReactComponent as DotNetIcon } from "../../assets/svg/NETcore.svg";
-import { ReactComponent as SqlServerIcon } from "../../assets/svg/MicrosoftSQLServer.svg";
-import { ReactComponent as ReactIcon } from "../../assets/svg/React.svg";
-import { ReactComponent as SpringBootIcon } from "../../assets/svg/Spring.svg";
-import { ReactComponent as PostgreSQLIcon } from "../../assets/svg/PostgresSQL.svg";
-import { ReactComponent as KotlinIcon } from "../../assets/svg/Kotlin.svg";
-import { ReactComponent as CSharpIcon } from "../../assets/svg/CSharp.svg";
-import {ReactComponent as NextJSIcon} from "../../assets/svg/NextJS.svg";
-import { ReactComponent as PostmanIcon } from "../../assets/svg/Postman.svg";
-import { ReactComponent as SwaggerIcon } from "../../assets/svg/Swagger.svg";
-import {ReactComponent as ExpoIcon} from "../../assets/svg/Expo.svg";
-import {ReactComponent as PythonIcon} from "../../assets/svg/Python.svg";
+import DotNetIcon from "../../assets/svg/NETcore.svg?react";
+import SqlServerIcon from "../../assets/svg/MicrosoftSQLServer.svg?react";
+import ReactIcon from "../../assets/svg/React.svg?react";
+import SpringBootIcon from "../../assets/svg/Spring.svg?react";
+import PostgreSQLIcon from "../../assets/svg/PostgresSQL.svg?react";
+import KotlinIcon from "../../assets/svg/Kotlin.svg?react";
+import CSharpIcon from "../../assets/svg/CSharp.svg?react";
+import NextJSIcon from "../../assets/svg/NextJS.svg?react";
+import PostmanIcon from "../../assets/svg/Postman.svg?react";
+import SwaggerIcon from "../../assets/svg/Swagger.svg?react";
+import ExpoIcon from "../../assets/svg/Expo.svg?react";
+import PythonIcon from "../../assets/svg/Python.svg?react";
 
-import { ReactComponent as AndroidIcon } from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-android.svg";
-import { ReactComponent as FirebaseIcon } from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-firebase.svg";
-import { ReactComponent as GitHubIcon } from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-github.svg";
-import { ReactComponent as HtmlIcon } from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-html5.svg";
-import { ReactComponent as CssIcon } from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-css3.svg";
-import { ReactComponent as JavaIcon } from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-java.svg";
-import { ReactComponent as JavaScriptIcon } from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-javascript.svg";
-import { ReactComponent as NodeIcon } from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-nodejs.svg";
-import { ReactComponent as TypeScriptIcon } from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-typescript.svg";
+import AndroidIcon from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-android.svg?react";
+import FirebaseIcon from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-firebase.svg?react";
+import GitHubIcon from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-github.svg?react";
+import HtmlIcon from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-html5.svg?react";
+import CssIcon from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-css3.svg?react";
+import JavaIcon from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-java.svg?react";
+import JavaScriptIcon from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-javascript.svg?react";
+import NodeIcon from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-nodejs.svg?react";
+import TypeScriptIcon from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-typescript.svg?react";
 
 const iconStyle = {
   width: 20,

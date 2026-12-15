@@ -1,3 +1,49 @@
+import _asset1 from "../../assets/images/moneyMinde1.webp";
+import _asset2 from "../../assets/images/moneyMinde2.webp";
+import _asset3 from "../../assets/images/moneyMinde3.webp";
+import _asset4 from "../../assets/images/moneyMinde4.webp";
+import _asset5 from "../../assets/images/portfolio1.webp";
+import _asset6 from "../../assets/images/portfolio2.webp";
+import _asset7 from "../../assets/images/portfolio3.webp";
+import _asset8 from "../../assets/images/portfolio4.webp";
+import _asset9 from "../../assets/images/portfolio5.webp";
+import _asset10 from "../../assets/images/portfolio6.webp";
+import _asset11 from "../../assets/images/portfolio7.webp";
+import _asset12 from "../../assets/images/portfolio8.webp";
+import _asset13 from "../../assets/images/webpage.webp";
+import _asset14 from "../../assets/images/webpage2.webp";
+import _asset15 from "../../assets/images/webpage3.webp";
+import _asset16 from "../../assets/images/webpage4.webp";
+import _asset17 from "../../assets/images/webapp5.webp";
+import _asset18 from "../../assets/images/webapp6.webp";
+import _asset19 from "../../assets/images/webapp7.webp";
+import _asset20 from "../../assets/images/InfoScreenShot.webp";
+import _asset21 from "../../assets/images/Gameplay-screenShot.webp";
+import _asset22 from "../../assets/images/todoList (1).webp";
+import _asset23 from "../../assets/images/todoList (2).webp";
+import _asset24 from "../../assets/images/todoList (3).webp";
+import _asset25 from "../../assets/images/todoList (4).webp";
+import _asset26 from "../../assets/images/todoList (5).webp";
+import _asset27 from "../../assets/images/todoList (6).webp";
+import _asset28 from "../../assets/images/todoList (7).webp";
+import _asset29 from "../../assets/images/todoList (8).webp";
+import _asset30 from "../../assets/images/todoList (9).webp";
+import _asset31 from "../../assets/images/todoList (10).webp";
+import _asset32 from "../../assets/images/todoList (11).webp";
+import _asset33 from "../../assets/images/todoList (12).webp";
+import _asset34 from "../../assets/images/todoList (13).webp";
+import _asset35 from "../../assets/images/todoList (14).webp";
+import _asset36 from "../../assets/images/bsb/BSBImages (1).png";
+import _asset37 from "../../assets/images/bsb/BSBImages (2).png";
+import _asset38 from "../../assets/images/bsb/BSBImages (3).png";
+import _asset39 from "../../assets/images/bsb/BSBImages (4).png";
+import _asset40 from "../../assets/images/bsb/BSBImages (5).png";
+import _asset41 from "../../assets/images/floodish/Floodish (1).png";
+import _asset42 from "../../assets/images/floodish/Floodish (2).png";
+import _asset43 from "../../assets/images/floodish/Floodish (3).png";
+import _asset44 from "../../assets/images/floodish/Floodish (4).png";
+import _asset45 from "../../assets/images/floodish/Floodish (5).png";
+import _asset46 from "../../assets/images/floodish/Floodish (6).png";
 import { arrayImagesTournamentBlazorDescription } from "../imagesArrays";
 
 import { imageArrayLendAHandDescription } from "./lendAHand";
@@ -7,70 +53,70 @@ import { imageArrayPolifansDescription } from "./polifans";
 import { arrayImagesTabliceMaturalne } from "./kartyMaturalne";
 
 const moneyMinderImages = [
-  require("../../assets/images/moneyMinde1.webp"),
-  require("../../assets/images/moneyMinde2.webp"),
-  require("../../assets/images/moneyMinde3.webp"),
-  require("../../assets/images/moneyMinde4.webp"),
+  _asset1,
+  _asset2,
+  _asset3,
+  _asset4,
 ];
 
 const arrayOfImagesPortfolio = [
-  require("../../assets/images/portfolio1.webp"),
-  require("../../assets/images/portfolio2.webp"),
-  require("../../assets/images/portfolio3.webp"),
-  require("../../assets/images/portfolio4.webp"),
-  require("../../assets/images/portfolio5.webp"),
-  require("../../assets/images/portfolio6.webp"),
-  require("../../assets/images/portfolio7.webp"),
-  require("../../assets/images/portfolio8.webp"),
+  _asset5,
+  _asset6,
+  _asset7,
+  _asset8,
+  _asset9,
+  _asset10,
+  _asset11,
+  _asset12,
 ];
 
 const arrayOfImagesWebApp = [
-  require("../../assets/images/webpage.webp"),
-  require("../../assets/images/webpage2.webp"),
-  require("../../assets/images/webpage3.webp"),
-  require("../../assets/images/webpage4.webp"),
-  require("../../assets/images/webapp5.webp"),
-  require("../../assets/images/webapp6.webp"),
-  require("../../assets/images/webapp7.webp"),
+  _asset13,
+  _asset14,
+  _asset15,
+  _asset16,
+  _asset17,
+  _asset18,
+  _asset19,
 ];
 
 const arrayOfImagesBlackJack = [
-  require("../../assets/images/InfoScreenShot.webp"),
-  require("../../assets/images/Gameplay-screenShot.webp"),
+  _asset20,
+  _asset21,
 ];
 
 const arrayImagesTodoList = [
-  require("../../assets/images/todoList (1).webp"),
-  require("../../assets/images/todoList (2).webp"),
-  require("../../assets/images/todoList (3).webp"),
-  require("../../assets/images/todoList (4).webp"),
-  require("../../assets/images/todoList (5).webp"),
-  require("../../assets/images/todoList (6).webp"),
-  require("../../assets/images/todoList (7).webp"),
-  require("../../assets/images/todoList (8).webp"),
-  require("../../assets/images/todoList (9).webp"),
-  require("../../assets/images/todoList (10).webp"),
-  require("../../assets/images/todoList (11).webp"),
-  require("../../assets/images/todoList (12).webp"),
-  require("../../assets/images/todoList (13).webp"),
-  require("../../assets/images/todoList (14).webp"),
+  _asset22,
+  _asset23,
+  _asset24,
+  _asset25,
+  _asset26,
+  _asset27,
+  _asset28,
+  _asset29,
+  _asset30,
+  _asset31,
+  _asset32,
+  _asset33,
+  _asset34,
+  _asset35,
 ];
 
 const bsbImages = [
-  require("../../assets/images/bsb/BSBImages (1).png"),
-  require("../../assets/images/bsb/BSBImages (2).png"),
-  require("../../assets/images/bsb/BSBImages (3).png"),
-  require("../../assets/images/bsb/BSBImages (4).png"),
-  require("../../assets/images/bsb/BSBImages (5).png"),
+  _asset36,
+  _asset37,
+  _asset38,
+  _asset39,
+  _asset40,
 ];
 
 const flooDishImages = [
-  require("../../assets/images/floodish/Floodish (1).png"),
-  require("../../assets/images/floodish/Floodish (2).png"),
-  require("../../assets/images/floodish/Floodish (3).png"),
-  require("../../assets/images/floodish/Floodish (4).png"),
-  require("../../assets/images/floodish/Floodish (5).png"),
-  require("../../assets/images/floodish/Floodish (6).png"),
+  _asset41,
+  _asset42,
+  _asset43,
+  _asset44,
+  _asset45,
+  _asset46,
 ];
 
 export const projectsData = [

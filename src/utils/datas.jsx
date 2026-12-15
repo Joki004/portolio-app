@@ -4,28 +4,28 @@ import Projects from "../pages/projects/projects";
 import Skills from "../pages/skills/skills";
 import ContactForm from "../pages/contacts/contact";
 import {projectsData} from "../utils/projects/projectsData";
-import { ReactComponent as CppIcon } from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-c-plus-plus.svg";
-import { ReactComponent as TypeScriptIcon } from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-typescript.svg";
-import { ReactComponent as HtmlIcon } from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-html5.svg";
-import { ReactComponent as ReactIcon } from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-react.svg";
-import { ReactComponent as JavaIcon } from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-java.svg";
-import { ReactComponent as PythonIcon } from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-python.svg";
-import { ReactComponent as NodejsIcon } from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-nodejs.svg";
-import { ReactComponent as GithubIcon } from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-github.svg";
-import { ReactComponent as GitIcon } from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-git.svg";
-import { ReactComponent as JavascriptIcon } from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-javascript.svg";
-import { ReactComponent as linkedinIcon } from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-linkedin.svg";
-import { ReactComponent as envelopeIcon } from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/regular/bx-envelope.svg";
-import { ReactComponent as FirebaseIcon } from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-firebase.svg";
-import { ReactComponent as FlaskIcon } from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-flask.svg";
-import { ReactComponent as StripeIcon } from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-stripe.svg";
+import CppIcon from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-c-plus-plus.svg?react";
+import TypeScriptIcon from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-typescript.svg?react";
+import HtmlIcon from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-html5.svg?react";
+import ReactIcon from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-react.svg?react";
+import JavaIcon from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-java.svg?react";
+import PythonIcon from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-python.svg?react";
+import NodejsIcon from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-nodejs.svg?react";
+import GithubIcon from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-github.svg?react";
+import GitIcon from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-git.svg?react";
+import JavascriptIcon from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-javascript.svg?react";
+import linkedinIcon from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-linkedin.svg?react";
+import envelopeIcon from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/regular/bx-envelope.svg?react";
+import FirebaseIcon from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-firebase.svg?react";
+import FlaskIcon from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-flask.svg?react";
+import StripeIcon from "../assets/boxicons-2.1.4/boxicons-2.1.4/svg/logos/bxl-stripe.svg?react";
 
-import { ReactComponent as SpringBootIcon } from "../assets/svg/Spring.svg";
-import { ReactComponent as PostgreSQLIcon } from "../assets/svg/PostgresSQL.svg";
-import { ReactComponent as SqlServerIcon } from "../assets/svg/MicrosoftSQLServer.svg";
+import SpringBootIcon from "../assets/svg/Spring.svg?react";
+import PostgreSQLIcon from "../assets/svg/PostgresSQL.svg?react";
+import SqlServerIcon from "../assets/svg/MicrosoftSQLServer.svg?react";
 
 
-const imageURL = require("../../src/assets/images/pictureOfme.jpeg");
+import imageURL from "../../src/assets/images/pictureOfme.jpeg";
 const person = {
   firstName: "Joram",
   lastName: "Mumb Mulaj Kambaj",

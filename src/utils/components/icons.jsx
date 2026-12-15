@@ -3,18 +3,18 @@ import { Player } from "@lordicon/react";
 import { useElements } from "../functions/context";
 
 //ALL IMPORTS FROM ICO JSON FILES
-const iconHome = require("../../assets/home-system-solid-41.json");
-const iconQrCode = require("../../assets/qr-code-wired-lineal-1335.json");
-const iconAbout = require("../../assets/account-system-solid-8.json");
-const iconEducation = require("../../assets/book-system-solid-19.json");
-const iconWork = require("../../assets/work-system-solid-178.json");
-const iconBug = require("../../assets/bug-system-solid-21.json");
-const iconEmail = require("../../assets/email-system-solid-59.json");
-const iconSettings = require("../../assets/rest-api-wired-lineal-1330.json");
-const iconArrowUp = require("../../assets/arrow-up-system-solid-11.json");
-const iconArrowDown = require("../../assets/arrow-down-system-solid-10.json");
-const iconPause = require("../../assets/pause-system-regular-77.json");
-const iconPlay = require("../../assets/play-system-regular-26.json");
+import iconHome from "../../assets/home-system-solid-41.json";
+import iconQrCode from "../../assets/qr-code-wired-lineal-1335.json";
+import iconAbout from "../../assets/account-system-solid-8.json";
+import iconEducation from "../../assets/book-system-solid-19.json";
+import iconWork from "../../assets/work-system-solid-178.json";
+import iconBug from "../../assets/bug-system-solid-21.json";
+import iconEmail from "../../assets/email-system-solid-59.json";
+import iconSettings from "../../assets/rest-api-wired-lineal-1330.json";
+import iconArrowUp from "../../assets/arrow-up-system-solid-11.json";
+import iconArrowDown from "../../assets/arrow-down-system-solid-10.json";
+import iconPause from "../../assets/pause-system-regular-77.json";
+import iconPlay from "../../assets/play-system-regular-26.json";
 
 //ALL STATES FOR EACH ICON
 

@@ -1,6 +1,6 @@
-import { ReactComponent as ChevronLeft } from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/solid/bxs-chevron-left.svg";
-import { ReactComponent as ChevronRight } from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/solid/bxs-chevron-right.svg";
-import { ReactComponent as VerticalLine } from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/regular/bx-dots-vertical-rounded.svg";
+import ChevronLeft from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/solid/bxs-chevron-left.svg?react";
+import ChevronRight from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/solid/bxs-chevron-right.svg?react";
+import VerticalLine from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/regular/bx-dots-vertical-rounded.svg?react";
 import { useElements } from "../../utils/functions/context";
 import "../sideBar/sideBar.css";
 const Chevron = ({ collapsed, handleCollapsed }) => {

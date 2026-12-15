@@ -3,8 +3,8 @@ import Button from "react-bootstrap/Button";
 import Modal from "react-bootstrap/Modal";
 import { useElements } from "../functions/context";
 import backgroundImage from "../../assets/sam-quek-0qHN3cX1M0U-unsplash.jpg";
-import { ReactComponent as ToggleRight } from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/regular/bx-toggle-right.svg";
-import { ReactComponent as ToggleLeft } from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/regular/bx-toggle-left.svg";
+import ToggleRight from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/regular/bx-toggle-right.svg?react";
+import ToggleLeft from "../../assets/boxicons-2.1.4/boxicons-2.1.4/svg/regular/bx-toggle-left.svg?react";
 export function SettingModal({ show, handleClose, handleShow }) {
   const {
     darkMode,
